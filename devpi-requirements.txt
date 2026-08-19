@@ -1,5 +1,5 @@
 # Main server and web views
-devpi-server==6.3.1
+devpi-server==6.20.2
 devpi-client==5.2.3
 devpi-web==4.0.8
 
